@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Special Message</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+
+        body {
+            /* Gradient Pink Background with soft hearts pattern */
+            background: linear-gradient(135deg, #ffc0cb 0%, #ff85a2 100%); /* Soft to Hot Pink Gradient */
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+            font-family: 'Caveat', cursive;
+            color: #4a0219; /* Deep Red/Maroon for contrast */
+            position: relative;
+            overflow: hidden; /* To contain the hearts */
+        }
+
+        .message-box {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            max-width: 700px;
+            text-align: center;
+            border: 5px solid #ff69b4; /* Hot Pink Border */
+            position: relative;
+            z-index: 10;
+        }
+
+        .message-text {
+            font-size: 2.2em;
+            line-height: 1.5;
+            font-weight: 700;
+            animation: pulse 4s infinite;
+        }
+
+        .highlight {
+            color: #ff0055; /* Bright accent for important words */
+            font-style: italic;
+        }
+        
+        .wifey {
+            display: block;
+            margin-top: 20px;
+            font-size: 3em;
+            color: #ff0055;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+        }
+
+        /* Floating Hearts Effect */
+        .heart {
+            position: absolute;
+            font-size: 2em;
+            color: rgba(255, 255, 255, 0.7);
+            animation: float 10s linear infinite;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        /* Positioning and animation delays for multiple hearts */
+        .heart:nth-child(1) { top: 10%; left: 15%; animation-duration: 12s; opacity: 0.8;}
+        .heart:nth-child(2) { top: 30%; right: 10%; animation-duration: 8s; font-size: 1.5em; opacity: 0.6;}
+        .heart:nth-child(3) { bottom: 5%; left: 50%; animation-duration: 15s; opacity: 0.9;}
+        .heart:nth-child(4) { top: 60%; left: 5%; animation-duration: 10s; font-size: 2.5em; opacity: 0.7;}
+        .heart:nth-child(5) { bottom: 20%; right: 20%; animation-duration: 9s; opacity: 0.5;}
+
+        /* Keyframe Animations */
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.01); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <span class="heart">💖</span>
+    <span class="heart">✨</span>
+    <span class="heart">🌸</span>
+    <span class="heart">🩷</span>
+    <span class="heart">💞</span>
+
+    <div class="message-box">
+        <p class="message-text">
+            I lovee youu soo much babeee I don't know how or ever i met you but truly it was the <span class="highlight">best thing ever happened to me</span>. Trust me, love, you deserve everything i have, you deserve ALL of me. 
+            <br><br>
+            I hope that I'm your everything—<span class="highlight">'first'</span>—let's it be a simple hug, a kiss, or a love letter. You are the first girl to ever bring me flowers....i have craved your name on my heart....it <span class="highlight">only AND ONLY BELONGS TO YOU</span>.....
+        </p>
+        <span class="wifey">MY WIFEY 🫶🏻✨</span>
+    </div>
+</body>
+</html>
